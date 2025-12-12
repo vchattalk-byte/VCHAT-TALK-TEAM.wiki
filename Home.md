@@ -1,7 +1,5 @@
 Welcome to the VCHAT-TALK-TEAM wiki!
 
-Dưới đây là nội dung đã được chỉnh sửa và trình bày lại dưới dạng **Markdown** rõ ràng, đúng chuẩn:
-
 ---
 
 # VCHAT-TALK-TEAM — SPRINT 3 (CHAT009)
