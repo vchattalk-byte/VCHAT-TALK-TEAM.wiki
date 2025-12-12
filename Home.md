@@ -17,6 +17,7 @@ Bao gồm các **Annotations** cần thiết cho việc ánh xạ dữ liệu (*
 
 Để đảm bảo tính nhất quán, nên tuân thủ theo `MessageDTO` và các Annotation đã quy định.
 Có thể xem qua file `MessageDTO` để biết thêm.
+
 ---
 
 ## **3. JSON Structure Reference (On the Wire)**
@@ -27,7 +28,6 @@ Có thể xem qua file `MessageDTO` để biết thêm.
   "sender": "admin_user",
   "content": "Chào mừng bạn đến với VChatTalk!",
   "roomId": "room_general_01",
-  "roomType": "PUBLIC",
   "timestamp": "2025-12-11T13:45:30.123Z"
 }
 ```
@@ -43,16 +43,6 @@ public enum MessageType {
     JOIN,       // Người dùng vào phòng
     MESSAGE,    // Tin nhắn chat
     LEAVE       // Người dùng thoát phòng
-}
-```
-
-### **RoomType**
-
-```java
-public enum RoomType {
-    GLOBAL,     // Chat toàn hệ thống
-    PUBLIC,     // Chat phòng công khai
-    PRIVATE     // Chat mật/nhóm kín
 }
 ```
 
