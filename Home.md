@@ -2,7 +2,7 @@ Welcome to the VCHAT-TALK-TEAM wiki!
 
 ---
 
-# VCHAT-TALK-TEAM — SPRINT 3 (CHAT009)
+# VCHAT-TALK-TEAM — FEAT(MessageDTO) (SPRINT 3)
 
 ---
 
