@@ -1,4 +1,4 @@
-# Sprint 4 – Command Parser Service (SCRUM-67 & SCRUM-68)
+# Sprint 4 – Command Parser Service 
 
 This document describes the implementation of the **Command Parser Service** developed in Sprint 4, covering Jira tasks **SCRUM-67** and **SCRUM-68**.
 
