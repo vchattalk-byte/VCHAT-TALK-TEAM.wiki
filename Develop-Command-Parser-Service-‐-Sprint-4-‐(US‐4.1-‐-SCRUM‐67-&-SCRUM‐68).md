@@ -79,10 +79,44 @@ This ensures strict and deterministic command parsing behavior.
 
 ---
 
-## Notes
+## SCRUM-69 – Handle Invalid or Unsupported Commands
 
-- This document covers **SCRUM-67 and SCRUM-68 only**
-- Invalid command handling (FR-07) is covered separately in **SCRUM-69**
-- Message routing and private chat logic are implemented in **CHAT-014**
+### Objective
 
----
+Implement logic to properly handle **invalid or unsupported commands** in the Command Parser Service, ensuring clear user feedback and preventing incorrect command processing.
+
+### Description
+
+When user input starts with `/` but does **not match any supported command pattern**, the system classifies it as an **invalid command**.  
+Instead of treating such input as a normal message, the parser returns a structured error result that can be handled by higher-level components.
+
+This guarantees predictable behavior and improves user experience by explicitly notifying users of incorrect command usage.
+
+### Behavior Rules
+
+- Inputs starting with `/`:
+  - If matching a supported command → classified as a valid command
+  - If not matching any supported command → classified as an invalid command
+- Invalid commands:
+  - Are **not** processed as normal chat messages
+  - Trigger an error response indicating unsupported or incorrect command usage
+
+### Scope
+
+**In Scope:**
+- Detect commands starting with `/` that do not match known patterns
+- Return a parsing result indicating an invalid command
+- Provide a clear error message for invalid commands
+
+**Out of Scope:**
+- Client-side error display
+- Command execution logic
+- Message routing or WebSocket handling
+- Localization or UI formatting of error messages
+
+### Result
+
+- Users receive clear feedback for incorrect or unsupported commands
+- Invalid commands are prevented from entering normal message flow
+- Command parsing behavior is deterministic and robust
+- Improves overall reliability of the Command Parser Service
