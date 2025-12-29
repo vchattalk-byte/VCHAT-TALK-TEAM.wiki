@@ -1,4 +1,4 @@
-# Feature Documentation: CHAT-014A (US-4.2)
+# Feature Documentation: Sprint 4 (US-4.2)
 
 ## 📌 Overview
 
