@@ -1,7 +1,5 @@
 # Sprint 4 – Command Parser Service 
 
-This document describes the implementation of the **Command Parser Service** developed in Sprint 4, covering Jira tasks **SCRUM-67** and **SCRUM-68**.
-
 The purpose of this component is to analyze raw chat input and classify it as a command or a normal message, serving as a foundation for private messaging and routing logic in later sprints.
 
 ---
