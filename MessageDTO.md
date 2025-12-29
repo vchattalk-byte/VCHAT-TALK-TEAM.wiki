@@ -1,7 +1,3 @@
-Welcome to the VCHAT-TALK-TEAM wiki!
-
----
-
 # VCHAT-TALK-TEAM — FEAT(MessageDTO) (SPRINT 3)
 
 ---
