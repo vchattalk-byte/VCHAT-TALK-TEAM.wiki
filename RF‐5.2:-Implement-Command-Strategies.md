@@ -96,8 +96,3 @@ To add a new feature (e.g., `/kick`), follow the **Open/Closed Principle**:
     }
     ```
 3.  **Step 3:** Done! The `CommandExecutor` will automatically pick it up. No need to modify existing handler code.
-
----
-
-**Author:** TQT279
-**Refactored Date:** Jan 2026
