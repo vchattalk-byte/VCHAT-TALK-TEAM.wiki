@@ -1,6 +1,3 @@
-# RF-5.1 – Introduce Command Strategy & CommandExecutor
-Sprint 5
-
 This document describes the architectural foundation work completed in Sprint 5 for  
 **RF-5.1: Create ChatCommand Interface & CommandExecutor Service**.
 
