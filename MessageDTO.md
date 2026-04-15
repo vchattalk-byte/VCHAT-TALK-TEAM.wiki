@@ -1,4 +1,4 @@
-# VCHAT-TALK-TEAM — FEAT(MessageDTO) (SPRINT 3)
+# US-3.1: MESSAGEDTO
 
 ---
 
